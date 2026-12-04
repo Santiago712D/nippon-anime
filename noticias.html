@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Titulares recientes de anime de fuentes especializadas, enlazados a sus artículos originales.">
+  <meta name="theme-color" content="#1b1a1b">
+  <title>Noticias | Nippon / Anime</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+  <script src="js/interacciones.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="Nippon Anime — inicio">
+      <span class="brand__mark" role="img" aria-label="Bandera de Japón"><span class="brand__disc"></span></span>
+      <span><span class="brand__text">NIPPON / ANIME</span><span class="brand__subtitle">日本のアニメ · Cultura visual</span></span>
+    </a>
+    <div class="language-switch" aria-label="Selector de idioma"><a class="language-switch__link" href="noticias.html" lang="es" aria-current="page">ES</a><span class="language-switch__separator" aria-hidden="true">/</span><a class="language-switch__link" href="noticias-en.html" lang="en">EN</a></div>
+  </div>
+</header>
+<nav class="primary-nav" aria-label="Navegación principal"><a class="primary-nav__link" href="index.html">Inicio</a><a class="primary-nav__link" href="historia.html">Historia</a><a class="primary-nav__link" href="cultura.html">25 animes</a><a class="primary-nav__link" href="universos.html">Universos</a><a class="primary-nav__link" href="noticias.html" aria-current="page">Noticias</a></nav>
+<main id="contenido" class="site-main container">
+<section class="page-intro" aria-labelledby="page-title">
+  <span class="eyebrow">04 · Actualidad</span>
+  <h1 id="page-title">Noticias recientes del mundo del anime.</h1>
+  <p class="page-intro__lead">Consulta titulares recientes de medios especializados. La lista se actualiza desde la fuente cuando abres la página; los titulares enlazan a sus artículos originales.</p>
+</section>
+<section class="section news-section" aria-labelledby="news-feed-title" data-news-feed>
+  <div class="news-toolbar"><div><span class="eyebrow">Titulares en español · Ramen Para Dos</span><h2 id="news-feed-title">Últimos titulares</h2><p class="section__intro" data-news-status role="status" aria-live="polite">Cargando titulares recientes…</p></div><button class="news-refresh" type="button" data-news-refresh>Actualizar titulares</button></div>
+  <p class="news-language-note">Los titulares se muestran en el idioma original de la fuente.</p>
+  <div class="news-grid" data-news-items aria-live="polite" aria-busy="true"></div>
+  <div class="news-fallback" data-news-fallback hidden><p>No se pudieron cargar las noticias ahora. Puedes abrir directamente el portal de actualidad.</p><a class="button-link" href="https://ramenparados.com/actualidad/" target="_blank" rel="noopener noreferrer">Ramen Para Dos · Actualidad ↗</a></div>
+  <p class="news-updated" data-news-updated hidden>Actualizado al consultar: <time data-news-time></time></p>
+  <div class="source-note"><span class="eyebrow">Fuente de noticias</span><p><a href="https://ramenparados.com/actualidad/" target="_blank" rel="noopener noreferrer">Ramen Para Dos · Actualidad ↗</a></p><p>Los titulares se reciben mediante RSS y se consultan con una API pública de conversión de feeds. Si el servicio está temporalmente limitado, se mantiene el enlace directo a la fuente.</p></div>
+</section>
+</main>
+<footer class="site-footer"><div class="container site-footer__inner">
+  <span class="site-footer__brand">NIPPON / ANIME</span>
+  <p class="site-footer__copy">Anime como expresión cultural japonesa · Proyecto académico bilingüe</p>
+</div></footer>
+</body>
+</html>
+

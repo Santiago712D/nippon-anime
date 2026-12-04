@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recent anime headlines from specialist sources, linked to the original articles.">
+  <meta name="theme-color" content="#1b1a1b">
+  <title>News | Nippon / Anime</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+  <script src="js/interacciones.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index-en.html" aria-label="Nippon Anime — home">
+      <span class="brand__mark" role="img" aria-label="Flag of Japan"><span class="brand__disc"></span></span>
+      <span><span class="brand__text">NIPPON / ANIME</span><span class="brand__subtitle">日本のアニメ · Visual culture</span></span>
+    </a>
+    <div class="language-switch" aria-label="Language selector"><a class="language-switch__link" href="noticias.html" lang="es">ES</a><span class="language-switch__separator" aria-hidden="true">/</span><a class="language-switch__link" href="noticias-en.html" lang="en" aria-current="page">EN</a></div>
+  </div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation"><a class="primary-nav__link" href="index-en.html">Home</a><a class="primary-nav__link" href="historia-en.html">History</a><a class="primary-nav__link" href="cultura-en.html">Anime</a><a class="primary-nav__link" href="universos-en.html">Universes</a><a class="primary-nav__link" href="noticias-en.html" aria-current="page">News</a></nav>
+<main id="contenido" class="site-main container">
+<section class="page-intro" aria-labelledby="page-title">
+  <span class="eyebrow">04 · News desk</span>
+  <h1 id="page-title">Recent news from the anime world.</h1>
+  <p class="page-intro__lead">Browse recent headlines from specialist outlets. The list refreshes from its source when you open this page; headlines link to the original articles.</p>
+</section>
+<section class="section news-section" aria-labelledby="news-feed-title" data-news-feed>
+  <div class="news-toolbar"><div><span class="eyebrow">Headlines in English · Anime News Network</span><h2 id="news-feed-title">Latest headlines</h2><p class="section__intro" data-news-status role="status" aria-live="polite">Loading recent headlines…</p></div><button class="news-refresh" type="button" data-news-refresh>Refresh headlines</button></div>
+  <p class="news-language-note">Headlines are shown in the source's original language.</p>
+  <div class="news-grid" data-news-items aria-live="polite" aria-busy="true"></div>
+  <div class="news-fallback" data-news-fallback hidden><p>News could not be loaded right now. You can open the source's news page directly.</p><a class="button-link" href="https://www.animenewsnetwork.com/news/" target="_blank" rel="noopener noreferrer">Anime News Network · News ↗</a></div>
+  <p class="news-updated" data-news-updated hidden>Updated when checked: <time data-news-time></time></p>
+  <div class="source-note"><span class="eyebrow">News source</span><p><a href="https://www.animenewsnetwork.com/news/" target="_blank" rel="noopener noreferrer">Anime News Network · News ↗</a></p><p>Headlines are retrieved via RSS through a public feed-conversion API. If the service is temporarily unavailable, the direct source link remains available.</p></div>
+</section>
+</main>
+<footer class="site-footer"><div class="container site-footer__inner">
+  <span class="site-footer__brand">NIPPON / ANIME</span>
+  <p class="site-footer__copy">Anime as Japanese cultural expression · Bilingual academic project</p>
+</div></footer>
+</body>
+</html>
+
